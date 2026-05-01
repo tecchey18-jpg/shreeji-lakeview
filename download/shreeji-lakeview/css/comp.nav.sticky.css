@@ -1,0 +1,209 @@
+/* ============================================
+   Component — Sticky Navigation
+   ============================================ */
+
+.nav--sticky {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: var(--z-sticky);
+  transition: background var(--dur-base) var(--ease-smooth),
+              box-shadow var(--dur-base) var(--ease-smooth),
+              padding var(--dur-base) var(--ease-smooth);
+  padding: var(--sp-3) 0;
+}
+
+/* Transparent state — on hero */
+.nav--sticky--transparent {
+  background: transparent;
+  box-shadow: none;
+}
+
+/* Solid state — after scroll */
+.nav--sticky--solid {
+  background: var(--clr-ink);
+  box-shadow: 0 2px 20px rgba(0, 0, 0, 0.15);
+  padding: var(--sp-2) 0;
+}
+
+.nav--sticky--solid-light {
+  background: var(--clr-cream);
+  box-shadow: 0 2px 20px rgba(10, 10, 10, 0.08);
+  padding: var(--sp-2) 0;
+}
+
+/* Inner container */
+.nav--sticky__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: 0 var(--container-pad);
+}
+
+/* Logo */
+.nav--sticky__logo {
+  font-family: var(--ff-serif);
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--clr-cream);
+  letter-spacing: 0.05em;
+  line-height: 1.2;
+  transition: color var(--dur-fast) var(--ease-smooth);
+}
+
+.nav--sticky--solid-light .nav--sticky__logo {
+  color: var(--clr-ink);
+}
+
+.nav--sticky__logo-sub {
+  display: block;
+  font-family: var(--ff-sans);
+  font-size: 0.6rem;
+  font-weight: 500;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--clr-gold);
+  margin-top: 2px;
+}
+
+/* Desktop Links */
+.nav--sticky__links {
+  display: none;
+  align-items: center;
+  gap: var(--sp-4);
+}
+
+@media (min-width: 768px) {
+  .nav--sticky__links {
+    display: flex;
+  }
+}
+
+.nav--sticky__link {
+  font-family: var(--ff-sans);
+  font-size: 0.8rem;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--clr-cream);
+  position: relative;
+  padding: 4px 0;
+  transition: color var(--dur-fast) var(--ease-smooth);
+}
+
+.nav--sticky--solid-light .nav--sticky__link {
+  color: var(--clr-ink);
+}
+
+.nav--sticky__link::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  height: 1.5px;
+  background: var(--clr-gold);
+  transition: width var(--dur-base) var(--ease-smooth);
+}
+
+.nav--sticky__link:hover::after,
+.nav--sticky__link--active::after {
+  width: 100%;
+}
+
+.nav--sticky__link:hover,
+.nav--sticky__link--active {
+  color: var(--clr-gold);
+}
+
+/* CTA in nav */
+.nav--sticky__cta {
+  display: none;
+}
+
+@media (min-width: 768px) {
+  .nav--sticky__cta {
+    display: inline-flex;
+  }
+}
+
+/* Hamburger */
+.nav--sticky__hamburger {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 5px;
+  width: 28px;
+  height: 28px;
+  cursor: pointer;
+  z-index: calc(var(--z-overlay) + 1);
+}
+
+@media (min-width: 768px) {
+  .nav--sticky__hamburger {
+    display: none;
+  }
+}
+
+.nav--sticky__hamburger-line {
+  width: 100%;
+  height: 2px;
+  background: var(--clr-cream);
+  border-radius: 2px;
+  transition: all var(--dur-base) var(--ease-smooth);
+  transform-origin: center;
+}
+
+.nav--sticky--solid-light .nav--sticky__hamburger-line {
+  background: var(--clr-ink);
+}
+
+/* Hamburger open state */
+.nav--sticky__hamburger--open .nav--sticky__hamburger-line:nth-child(1) {
+  transform: rotate(45deg) translate(5px, 5px);
+}
+
+.nav--sticky__hamburger--open .nav--sticky__hamburger-line:nth-child(2) {
+  opacity: 0;
+}
+
+.nav--sticky__hamburger--open .nav--sticky__hamburger-line:nth-child(3) {
+  transform: rotate(-45deg) translate(5px, -5px);
+}
+
+/* Mobile Menu Overlay */
+.nav--sticky__mobile {
+  position: fixed;
+  inset: 0;
+  background: var(--clr-ink);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--sp-4);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity var(--dur-base) var(--ease-smooth);
+  z-index: var(--z-overlay);
+}
+
+.nav--sticky__mobile--open {
+  opacity: 1;
+  pointer-events: all;
+}
+
+.nav--sticky__mobile-link {
+  font-family: var(--ff-serif);
+  font-size: 2rem;
+  font-weight: 600;
+  color: var(--clr-cream);
+  letter-spacing: 0.05em;
+  transition: color var(--dur-fast) var(--ease-smooth);
+}
+
+.nav--sticky__mobile-link:hover {
+  color: var(--clr-gold);
+}

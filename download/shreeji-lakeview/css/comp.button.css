@@ -1,0 +1,159 @@
+/* ============================================
+   Component — Button
+   ============================================ */
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--sp-1);
+  padding: var(--sp-2) var(--sp-4);
+  font-family: var(--ff-sans);
+  font-size: 0.875rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  border-radius: var(--radius-sm);
+  transition: all var(--dur-base) var(--ease-smooth);
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+}
+
+.btn::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 0;
+  height: 100%;
+  transition: width var(--dur-base) var(--ease-smooth);
+  z-index: 0;
+}
+
+.btn span {
+  position: relative;
+  z-index: 1;
+}
+
+/* Primary — Gold outline, fill on hover */
+.btn--primary {
+  border: 1.5px solid var(--clr-gold);
+  color: var(--clr-gold);
+  background: transparent;
+}
+
+.btn--primary::before {
+  background: var(--clr-gold);
+}
+
+.btn--primary:hover::before,
+.btn--primary:focus::before {
+  width: 100%;
+}
+
+.btn--primary:hover,
+.btn--primary:focus {
+  color: var(--clr-ink);
+}
+
+/* Secondary — Solid gold */
+.btn--secondary {
+  border: 1.5px solid var(--clr-gold);
+  color: var(--clr-ink);
+  background: var(--clr-gold);
+}
+
+.btn--secondary:hover,
+.btn--secondary:focus {
+  background: var(--clr-gold-light);
+  border-color: var(--clr-gold-light);
+  color: var(--clr-ink);
+}
+
+/* Dark — On cream backgrounds */
+.btn--dark {
+  border: 1.5px solid var(--clr-ink);
+  color: var(--clr-ink);
+  background: transparent;
+}
+
+.btn--dark::before {
+  background: var(--clr-ink);
+}
+
+.btn--dark:hover::before,
+.btn--dark:focus::before {
+  width: 100%;
+}
+
+.btn--dark:hover,
+.btn--dark:focus {
+  color: var(--clr-cream);
+}
+
+/* Light — On dark backgrounds */
+.btn--light {
+  border: 1.5px solid var(--clr-cream);
+  color: var(--clr-cream);
+  background: transparent;
+}
+
+.btn--light::before {
+  background: var(--clr-cream);
+}
+
+.btn--light:hover::before,
+.btn--light:focus::before {
+  width: 100%;
+}
+
+.btn--light:hover,
+.btn--light:focus {
+  color: var(--clr-ink);
+}
+
+/* WhatsApp specific */
+.btn--whatsapp {
+  border: 1.5px solid #25D366;
+  color: #25D366;
+  background: transparent;
+}
+
+.btn--whatsapp::before {
+  background: #25D366;
+}
+
+.btn--whatsapp:hover::before,
+.btn--whatsapp:focus::before {
+  width: 100%;
+}
+
+.btn--whatsapp:hover,
+.btn--whatsapp:focus {
+  color: var(--clr-white);
+}
+
+/* Size variants */
+.btn--sm {
+  padding: var(--sp-1) var(--sp-3);
+  font-size: 0.75rem;
+}
+
+.btn--lg {
+  padding: var(--sp-3) var(--sp-6);
+  font-size: 1rem;
+}
+
+/* Icon inside button */
+.btn__icon {
+  width: 18px;
+  height: 18px;
+  position: relative;
+  z-index: 1;
+  transition: transform var(--dur-fast) var(--ease-smooth);
+}
+
+.btn:hover .btn__icon {
+  transform: translateX(3px);
+}

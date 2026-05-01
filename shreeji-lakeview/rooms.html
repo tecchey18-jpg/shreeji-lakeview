@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore our rooms — Deluxe, Premium Suite, and Lake View. Each designed for comfort with stunning views at Shreeji Guest House.">
+  <meta name="theme-color" content="#0A0A0A">
+  <title>Rooms — SHREEJI GUEST HOUSE & THE LAKE VIEW HOTEL</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link rel="stylesheet" href="css/core.base.css">
+  <link rel="stylesheet" href="css/core.layout.css">
+  <link rel="stylesheet" href="css/comp.button.css">
+  <link rel="stylesheet" href="css/comp.card.room.css">
+  <link rel="stylesheet" href="css/comp.nav.sticky.css">
+  <link rel="stylesheet" href="css/comp.section.css">
+  <link rel="stylesheet" href="css/page.home.css">
+</head>
+<body>
+
+  <!-- ========== STICKY NAVIGATION ========== -->
+  <nav class="nav--sticky nav--sticky--transparent" aria-label="Main navigation">
+    <div class="nav--sticky__inner">
+      <a href="index.html" class="nav--sticky__logo">
+        SHREEJI
+        <span class="nav--sticky__logo-sub">Lake View Hotel</span>
+      </a>
+      <div class="nav--sticky__links">
+        <a href="index.html" class="nav--sticky__link">Home</a>
+        <a href="rooms.html" class="nav--sticky__link nav--sticky__link--active">Rooms</a>
+        <a href="experience.html" class="nav--sticky__link">Experience</a>
+        <a href="gallery.html" class="nav--sticky__link">Gallery</a>
+        <a href="about.html" class="nav--sticky__link">About</a>
+        <a href="contact.html" class="nav--sticky__link">Contact</a>
+      </div>
+      <a href="#booking" class="btn btn--primary btn--sm nav--sticky__cta"><span>Book Now</span></a>
+      <div class="nav--sticky__hamburger" aria-label="Toggle menu" role="button" tabindex="0">
+        <span class="nav--sticky__hamburger-line"></span>
+        <span class="nav--sticky__hamburger-line"></span>
+        <span class="nav--sticky__hamburger-line"></span>
+      </div>
+    </div>
+    <div class="nav--sticky__mobile">
+      <a href="index.html" class="nav--sticky__mobile-link">Home</a>
+      <a href="rooms.html" class="nav--sticky__mobile-link">Rooms</a>
+      <a href="experience.html" class="nav--sticky__mobile-link">Experience</a>
+      <a href="gallery.html" class="nav--sticky__mobile-link">Gallery</a>
+      <a href="about.html" class="nav--sticky__mobile-link">About</a>
+      <a href="contact.html" class="nav--sticky__mobile-link">Contact</a>
+    </div>
+  </nav>
+
+  <main>
+
+    <!-- ========== PAGE HERO ========== -->
+    <section class="blk-page-hero">
+      <img class="blk-page-hero__bg" src="assets/img/rooms-hero.jpg" alt="Luxury hotel room with lake view" loading="eager">
+      <div class="blk-page-hero__overlay"></div>
+      <div class="blk-page-hero__content">
+        <span class="blk-page-hero__label">Our Rooms</span>
+        <h1 class="blk-page-hero__title">Rest by the Lake</h1>
+      </div>
+    </section>
+
+    <!-- ========== INTRO ========== -->
+    <section class="blk-content-section l-section--lg" style="background: var(--clr-cream);">
+      <div class="l-container l-container--narrow u-text-center">
+        <span class="blk-section-header__label">Accommodations</span>
+        <h2 class="blk-section-header__heading l-mb-3" style="color: var(--clr-ink);">Rooms Crafted for Comfort & Calm</h2>
+        <p class="blk-section-header__subtext" style="color: #666; margin: 0 auto;">
+          Every room at Shreeji Guest House is designed with intention — blending modern amenities
+          with natural materials and soft, warm tones. Whether you seek a cozy retreat or a spacious
+          suite with lake views, each space invites you to unwind completely.
+        </p>
+      </div>
+    </section>
+
+    <!-- ========== ROOMS LIST ========== -->
+    <section class="l-section--lg" style="background: var(--clr-cream);">
+      <div class="l-container">
+
+        <!-- Deluxe Room — Full Width -->
+        <article class="blk-room-detail l-mb-8" style="display: grid; grid-template-columns: 1fr; gap: var(--sp-6);">
+          <div style="display: grid; grid-template-columns: 1fr; gap: var(--sp-4);" class="blk-content-section">
+            <div class="card--room__media" style="aspect-ratio: 16/9; border-radius: var(--radius-md); overflow: hidden;">
+              <img src="assets/img/rooms/deluxe.jpg" alt="Deluxe Room — warm interiors with modern amenities" loading="lazy" style="width:100%; height:100%; object-fit:cover;">
+            </div>
+            <div>
+              <span class="card--room__tag">Comfort</span>
+              <h3 class="card--room__title" style="font-size: 1.8rem; margin-bottom: var(--sp-2);">Deluxe Room</h3>
+              <div class="card--room__meta l-mb-3">
+                <span class="card--room__meta-item">
+                  <svg class="card--room__meta-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"/></svg>
+                  2 Guests
+                </span>
+                <span class="card--room__meta-item">
+                  <svg class="card--room__meta-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 8V6a2 2 0 012-2h2M4 16v2a2 2 0 002 2h2m8-16h2a2 2 0 012 2v2m0 8v2a2 2 0 01-2 2h-2"/></svg>
+                  280 sq ft
+                </span>
+                <span class="card--room__meta-item">
+                  <svg class="card--room__meta-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-4 0a1 1 0 01-1-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 01-1 1"/></svg>
+                  King Bed
+                </span>
+              </div>
+              <p style="color: #555; line-height: 1.7; margin-bottom: var(--sp-3); max-width: 600px;">
+                Our Deluxe Rooms offer a comfortable retreat featuring king-sized beds with premium linens,
+                elegant wooden furnishings, and a thoughtfully designed workspace. The warm color palette
+                and soft lighting create an atmosphere of calm, while modern amenities including high-speed
+                WiFi, a 42-inch smart TV, and a well-appointed en-suite bathroom ensure every convenience
+                is at your fingertips. Perfect for solo travelers and couples seeking a peaceful getaway.
+              </p>
+              <div class="card--room__price l-mb-3">₹2,500 <span>/ night</span></div>
+              <a href="#booking" class="btn btn--primary"><span>Book Deluxe Room</span></a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Premium Suite — Full Width -->
+        <article class="blk-room-detail l-mb-8 blk-content-section" style="display: grid; grid-template-columns: 1fr; gap: var(--sp-6);">
+          <div style="display: grid; grid-template-columns: 1fr; gap: var(--sp-4);">
+            <div class="card--room__media" style="aspect-ratio: 16/9; border-radius: var(--radius-md); overflow: hidden;">
+              <img src="assets/img/rooms/suite.jpg" alt="Premium Suite — spacious living area with refined elegance" loading="lazy" style="width:100%; height:100%; object-fit:cover;">
+            </div>
+            <div>
+              <span class="card--room__tag">Luxury</span>
+              <h3 class="card--room__title" style="font-size: 1.8rem; margin-bottom: var(--sp-2);">Premium Suite</h3>
+              <div class="card--room__meta l-mb-3">
+                <span class="card--room__meta-item">
+                  <svg class="card--room__meta-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"/></svg>
+                  3 Guests
+                </span>
+                <span class="card--room__meta-item">
+                  <svg class="card--room__meta-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 8V6a2 2 0 012-2h2M4 16v2a2 2 0 002 2h2m8-16h2a2 2 0 012 2v2m0 8v2a2 2 0 01-2 2h-2"/></svg>
+                  420 sq ft
+                </span>
+                <span class="card--room__meta-item">
+                  <svg class="card--room__meta-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-4 0a1 1 0 01-1-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 01-1 1"/></svg>
+                  King Bed + Sofa
+                </span>
+              </div>
+              <p style="color: #555; line-height: 1.7; margin-bottom: var(--sp-3); max-width: 600px;">
+                The Premium Suite elevates your stay with a separate living area adorned with curated art
+                and plush seating, creating a home-away-from-home experience. The bedroom features a
+                luxurious king bed, while the living space includes a premium sofa bed for a third guest.
+                Enjoy a spacious marble bathroom with rain shower, a mini-bar stocked with local delicacies,
+                and a private balcony overlooking our landscaped gardens. Ideal for families or those
+                who appreciate extra space and sophistication.
+              </p>
+              <div class="card--room__price l-mb-3">₹4,500 <span>/ night</span></div>
+              <a href="#booking" class="btn btn--primary"><span>Book Premium Suite</span></a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Lake View Room — Full Width -->
+        <article class="blk-room-detail blk-content-section" style="display: grid; grid-template-columns: 1fr; gap: var(--sp-6);">
+          <div style="display: grid; grid-template-columns: 1fr; gap: var(--sp-4);">
+            <div class="card--room__media" style="aspect-ratio: 16/9; border-radius: var(--radius-md); overflow: hidden;">
+              <img src="assets/img/rooms/lakeview.jpg" alt="Lake View Room — panoramic windows with serene lake views" loading="lazy" style="width:100%; height:100%; object-fit:cover;">
+            </div>
+            <div>
+              <span class="card--room__tag">Signature</span>
+              <h3 class="card--room__title" style="font-size: 1.8rem; margin-bottom: var(--sp-2);">Lake View Room</h3>
+              <div class="card--room__meta l-mb-3">
+                <span class="card--room__meta-item">
+                  <svg class="card--room__meta-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"/></svg>
+                  2 Guests
+                </span>
+                <span class="card--room__meta-item">
+                  <svg class="card--room__meta-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 8V6a2 2 0 012-2h2M4 16v2a2 2 0 002 2h2m8-16h2a2 2 0 012 2v2m0 8v2a2 2 0 01-2 2h-2"/></svg>
+                  380 sq ft
+                </span>
+                <span class="card--room__meta-item">
+                  <svg class="card--room__meta-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-4 0a1 1 0 01-1-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 01-1 1"/></svg>
+                  King Bed + View
+                </span>
+              </div>
+              <p style="color: #555; line-height: 1.7; margin-bottom: var(--sp-3); max-width: 600px;">
+                Our signature Lake View Rooms are the crown jewel of Shreeji. Floor-to-ceiling windows
+                frame the ever-changing canvas of the lake — from misty mornings when the water mirrors
+                the sky, to golden evenings when the sunset sets the horizon ablaze. Each room features
+                a private viewing deck, premium king bed positioned to capture the view, a deep soaking
+                tub facing the water, and bespoke furnishings crafted by local artisans. This is not
+                just a room; it's an experience that stays with you long after you leave.
+              </p>
+              <div class="card--room__price l-mb-3">₹5,500 <span>/ night</span></div>
+              <a href="#booking" class="btn btn--primary"><span>Book Lake View Room</span></a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ========== AMENITIES ========== -->
+    <section class="l-section--lg" style="background: var(--clr-ink);">
+      <div class="l-container u-text-center">
+        <span class="blk-section-header__label" style="color: var(--clr-gold);">All Rooms Include</span>
+        <h2 class="blk-section-header__heading l-mb-6" style="color: var(--clr-cream);">Premium Amenities</h2>
+
+        <div class="l-grid l-grid--4" style="max-width: 900px; margin: 0 auto;">
+          <div class="blk-content-section" style="text-align: center; padding: var(--sp-3);">
+            <svg style="width:32px; height:32px; color: var(--clr-gold); margin: 0 auto var(--sp-2);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8.111 16.404a5.5 5.5 0 017.778 0M12 20h.01m-7.08-7.071c3.904-3.905 10.236-3.905 14.14 0M1.394 9.393c5.857-5.857 15.355-5.857 21.213 0"/></svg>
+            <span style="color: var(--clr-cream); font-size: 0.9rem;">High-Speed WiFi</span>
+          </div>
+          <div class="blk-content-section" style="text-align: center; padding: var(--sp-3);">
+            <svg style="width:32px; height:32px; color: var(--clr-gold); margin: 0 auto var(--sp-2);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z"/></svg>
+            <span style="color: var(--clr-cream); font-size: 0.9rem;">Smart TV</span>
+          </div>
+          <div class="blk-content-section" style="text-align: center; padding: var(--sp-3);">
+            <svg style="width:32px; height:32px; color: var(--clr-gold); margin: 0 auto var(--sp-2);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707"/></svg>
+            <span style="color: var(--clr-cream); font-size: 0.9rem;">Air Conditioning</span>
+          </div>
+          <div class="blk-content-section" style="text-align: center; padding: var(--sp-3);">
+            <svg style="width:32px; height:32px; color: var(--clr-gold); margin: 0 auto var(--sp-2);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/></svg>
+            <span style="color: var(--clr-cream); font-size: 0.9rem;">Room Service</span>
+          </div>
+          <div class="blk-content-section" style="text-align: center; padding: var(--sp-3);">
+            <svg style="width:32px; height:32px; color: var(--clr-gold); margin: 0 auto var(--sp-2);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+            <span style="color: var(--clr-cream); font-size: 0.9rem;">Premium Linens</span>
+          </div>
+          <div class="blk-content-section" style="text-align: center; padding: var(--sp-3);">
+            <svg style="width:32px; height:32px; color: var(--clr-gold); margin: 0 auto var(--sp-2);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+            <span style="color: var(--clr-cream); font-size: 0.9rem;">In-Room Safe</span>
+          </div>
+          <div class="blk-content-section" style="text-align: center; padding: var(--sp-3);">
+            <svg style="width:32px; height:32px; color: var(--clr-gold); margin: 0 auto var(--sp-2);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"/></svg>
+            <span style="color: var(--clr-cream); font-size: 0.9rem;">Toiletries</span>
+          </div>
+          <div class="blk-content-section" style="text-align: center; padding: var(--sp-3);">
+            <svg style="width:32px; height:32px; color: var(--clr-gold); margin: 0 auto var(--sp-2);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+            <span style="color: var(--clr-cream); font-size: 0.9rem;">24/7 Front Desk</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== BOOKING FORM ========== -->
+    <section class="l-section--lg" style="background: var(--clr-ink);" id="booking">
+      <div class="l-container">
+        <div class="blk-section-header blk-section-header--light u-text-center l-mb-6">
+          <span class="blk-section-header__label">Book Your Room</span>
+          <h2 class="blk-section-header__heading">Reserve Your Stay</h2>
+          <p class="blk-section-header__subtext">Fill in your details and book directly via WhatsApp or email.</p>
+        </div>
+
+        <form class="blk-form" onsubmit="return false;">
+          <div class="blk-form__row blk-form__row--split">
+            <div class="blk-form__group">
+              <label class="blk-form__label" for="room-name">Your Name</label>
+              <input class="blk-form__input" type="text" id="room-name" name="name" placeholder="Full name" required>
+            </div>
+            <div class="blk-form__group">
+              <label class="blk-form__label" for="room-phone">Phone</label>
+              <input class="blk-form__input" type="tel" id="room-phone" name="phone" placeholder="+91 XXXXX XXXXX">
+            </div>
+          </div>
+
+          <div class="blk-form__row blk-form__row--split">
+            <div class="blk-form__group">
+              <label class="blk-form__label" for="room-checkin">Check-in</label>
+              <input class="blk-form__input" type="date" id="room-checkin" name="checkin" required>
+            </div>
+            <div class="blk-form__group">
+              <label class="blk-form__label" for="room-checkout">Check-out</label>
+              <input class="blk-form__input" type="date" id="room-checkout" name="checkout" required>
+            </div>
+          </div>
+
+          <div class="blk-form__row blk-form__row--split">
+            <div class="blk-form__group">
+              <label class="blk-form__label" for="room-type">Room Type</label>
+              <select class="blk-form__select" id="room-type" name="roomType">
+                <option value="Deluxe Room">Deluxe Room — ₹2,500/night</option>
+                <option value="Premium Suite">Premium Suite — ₹4,500/night</option>
+                <option value="Lake View Room">Lake View Room — ₹5,500/night</option>
+              </select>
+            </div>
+            <div class="blk-form__group">
+              <label class="blk-form__label" for="room-guests">Guests</label>
+              <select class="blk-form__select" id="room-guests" name="guests">
+                <option value="1">1 Guest</option>
+                <option value="2" selected>2 Guests</option>
+                <option value="3">3 Guests</option>
+                <option value="4">4 Guests</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="blk-form__actions">
+            <button type="button" class="btn btn--whatsapp btn--lg" data-booking="whatsapp">
+              <svg class="btn__icon" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+              <span>Book via WhatsApp</span>
+            </button>
+            <button type="button" class="btn btn--light" data-booking="gmail">
+              <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+              <span>Email Inquiry</span>
+            </button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="blk-footer">
+    <div class="blk-footer__grid">
+      <div class="blk-footer__brand">
+        <div class="blk-footer__brand-name">Shreeji Guest House & The Lake View Hotel</div>
+        <p class="blk-footer__brand-tagline">Stillness by the Lake — Premium boutique hospitality nestled beside serene waters.</p>
+      </div>
+      <div class="blk-footer__col">
+        <h4 class="blk-footer__col-title">Explore</h4>
+        <a href="rooms.html" class="blk-footer__col-link">Rooms</a>
+        <a href="experience.html" class="blk-footer__col-link">Experience</a>
+        <a href="gallery.html" class="blk-footer__col-link">Gallery</a>
+        <a href="about.html" class="blk-footer__col-link">About Us</a>
+      </div>
+      <div class="blk-footer__col">
+        <h4 class="blk-footer__col-title">Contact</h4>
+        <a href="tel:+919XXXXXXXXX" class="blk-footer__col-link">+91 9XXX XXX XXX</a>
+        <a href="mailto:yourhotel@gmail.com" class="blk-footer__col-link">yourhotel@gmail.com</a>
+      </div>
+      <div class="blk-footer__col">
+        <h4 class="blk-footer__col-title">Connect</h4>
+        <a href="#" class="blk-footer__col-link">Instagram</a>
+        <a href="#" class="blk-footer__col-link">Facebook</a>
+      </div>
+    </div>
+    <div class="blk-footer__bottom">
+      <span class="blk-footer__copyright">&copy; 2025 Shreeji Guest House & The Lake View Hotel. All rights reserved.</span>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp -->
+  <div class="blk-whatsapp" aria-label="Chat on WhatsApp" role="button" tabindex="0">
+    <div class="blk-whatsapp__pulse"></div>
+    <svg class="blk-whatsapp__icon" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  </div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
